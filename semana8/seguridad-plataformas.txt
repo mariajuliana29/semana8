@@ -1,0 +1,5 @@
+1. Implementar autenticación de dos factores para los usuarios.
+2. Realizar copias de seguridad periódicas de la información.
+3. Mantener actualizados los sistemas y aplicaciones utilizadas.
+4. Capacitar a los usuarios sobre buenas prácticas de seguridad digital.
+5. Monitorear continuamente posibles amenazas o accesos no autorizados.

@@ -1,0 +1,3 @@
+Activar la autenticación en dos pasos cuando esté disponible.
+Realizar copias de seguridad periódicas de la información importante.
+Evitar abrir enlaces o archivos de fuentes desconocidas.
